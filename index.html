@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#111827"><title>تسجيل الدخول | Raghad</title>
+<style>
+*{box-sizing:border-box}body{margin:0;min-height:100vh;font-family:Tahoma,Arial,sans-serif;color:#f8fafc;background:radial-gradient(circle at 15% 15%,#334a75 0,transparent 34%),linear-gradient(135deg,#0f172a,#172554 55%,#312e81);display:grid;place-items:center;padding:24px}.shell{width:min(100%,440px)}.brand{text-align:center;margin-bottom:24px}.mark{width:58px;height:58px;margin:0 auto 14px;border-radius:18px;display:grid;place-items:center;background:linear-gradient(135deg,#818cf8,#6366f1);font-size:27px;font-weight:bold;box-shadow:0 12px 30px #6366f155}.brand h1{font-size:27px;margin:0 0 8px}.brand p{margin:0;color:#cbd5e1;font-size:14px}.card{background:#ffffff10;border:1px solid #ffffff25;border-radius:24px;padding:32px;backdrop-filter:blur(16px);box-shadow:0 24px 70px #02061766}.card h2{margin:0 0 8px;font-size:22px}.sub{margin:0 0 26px;color:#cbd5e1;font-size:14px;line-height:1.7}label{display:block;margin:17px 0 9px;font-size:14px;color:#e2e8f0}.field{position:relative}input[type=email],input[type=password],input[type=text]{width:100%;padding:15px 16px;border-radius:12px;border:1px solid #ffffff30;background:#0f172a88;color:#fff;font-size:15px;outline:none}input::placeholder{color:#94a3b8}input:focus{border-color:#a5b4fc;box-shadow:0 0 0 3px #818cf833}.toggle{position:absolute;left:12px;top:50%;transform:translateY(-50%);border:0;background:transparent;color:#c7d2fe;cursor:pointer;font-size:12px}.options{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:18px 0 22px;font-size:13px;color:#cbd5e1}.remember{display:flex;align-items:center;gap:7px}.remember input{accent-color:#818cf8}a{color:#c7d2fe;text-decoration:none}a:hover{text-decoration:underline}.submit{width:100%;padding:15px;border:0;border-radius:12px;background:linear-gradient(90deg,#6366f1,#8b5cf6);color:white;font-size:16px;font-weight:bold;cursor:pointer;box-shadow:0 10px 24px #6366f144}.message{min-height:22px;margin:14px 0 0;text-align:center;font-size:13px;color:#fecaca}.footer{text-align:center;color:#94a3b8;font-size:12px;margin-top:22px}@media(max-width:480px){.card{padding:25px 21px}.brand h1{font-size:24px}}
+</style>
+</head>
+<body><main class="shell">
+<header class="brand"><div class="mark">R</div><h1>مرحباً بك من جديد</h1><p>صفحة تسجيل الدخول الخاصة بـ Raghad</p></header>
+<section class="card"><h2>تسجيل الدخول</h2><p class="sub">أدخل بياناتك للمتابعة إلى حسابك.</p>
+<form id="loginForm"><label for="email">البريد الإلكتروني</label><input id="email" name="email" type="email" placeholder="name@example.com" autocomplete="username" required>
+<label for="password">كلمة المرور</label><div class="field"><input id="password" name="password" type="password" placeholder="أدخل كلمة المرور" autocomplete="current-password" minlength="6" required><button class="toggle" type="button" id="togglePassword">إظهار</button></div>
+<div class="options"><label class="remember"><input type="checkbox" name="remember"> تذكرني</label><a href="#" id="forgotLink">نسيت كلمة المرور؟</a></div>
+<button class="submit" type="submit">دخول</button><p class="message" id="message" role="status" aria-live="polite"></p></form></section>
+<footer class="footer">© 2026 Raghad — جميع الحقوق محفوظة</footer></main>
+<script>
+const password=document.getElementById('password'),toggle=document.getElementById('togglePassword'),message=document.getElementById('message');
+toggle.addEventListener('click',()=>{const show=password.type==='password';password.type=show?'text':'password';toggle.textContent=show?'إخفاء':'إظهار';});
+document.getElementById('loginForm').addEventListener('submit',e=>{e.preventDefault();message.style.color='#bbf7d0';message.textContent='تم التحقق من تعبئة الحقول بنجاح. هذه واجهة تجريبية ولا تتصل بنظام حسابات.';});
+document.getElementById('forgotLink').addEventListener('click',e=>{e.preventDefault();message.style.color='#fde68a';message.textContent='هذه نسخة تجريبية؛ لم يتم إعداد استعادة كلمة المرور بعد.';});
+</script></body></html>
